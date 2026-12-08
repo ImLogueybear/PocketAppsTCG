@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "appId": "pocketvendortcg",
+  "version": "0.17.3",
+  "build": 115,
+  "tag": "v0.17.3",
+  "url": "https://pub-54a82c9e988c459da62f95d0bd9c78d9.r2.dev/apps/pocketvendortcg/v0.17.3/pocketvendortcg-debug.apk",
+  "sha256": "3d0b412ae2d9502ac17d5cb3cf77b5d39b6b7ac6390ae598fc1a79ff92b90fbe",
+  "size": 5139723,
+  "notes": "<!-- pocketvendortcg-version: 0.17.3 (115) sha=c3f06626db1feab074ba9388656c81473a3ad03d -->\n### PocketVendorTCG v0.17.3 — debug APK\n\n`pocketvendortcg-debug.apk` (debug-signed, for testing) is attached to this release.\n\n```bash\nadb install -r pocketvendortcg-debug.apk\n```\n\nVerify integrity against the attached `pocketvendortcg-debug.apk.sha256`.",
+  "releaseUrl": "https://github.com/ImLogueybear/PocketVendorTCG/releases/tag/v0.17.3",
+  "publishedAt": "2026-12-08T02:47:42.166Z"
+}
