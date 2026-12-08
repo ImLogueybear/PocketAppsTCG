@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "appId": "pocketvaulttcg",
+  "version": "0.36.3",
+  "build": 98,
+  "tag": "v0.36.3",
+  "url": "https://pub-54a82c9e988c459da62f95d0bd9c78d9.r2.dev/apps/pocketvaulttcg/v0.36.3/PocketVaultTCG-0.36.3-debug.apk",
+  "sha256": "546fbab809db6d0cd7c7c3eea11d125af25c82337e03df7f358576421f8709ec",
+  "size": 8228395,
+  "notes": "- **Bulk price refreshes no longer crawl on the PkmnPrices rate gate.**\r\n  `fetchPricesForCards` now runs TCGdex first for every card, then allows a\r\n  bounded PkmnPrices second pass only for the misses (default off; the\r\n  missing-value and wishlist buttons cap it at 20 per run). PkmnPrices spaces\r\n  requests 1.1 s apart, so an unbounded fallback made a large run effectively one\r\n  card per second. Cards left after the cap are reported for an individual Check\r\n  price, which keeps the full chain.\r\n- **TCGdex card ids are resolved from the set's card list.** The set list has no\r\n  prices but every `localId`, so `tcgdexSetNumberMap` removes the blind candidate\r\n  probing (several 404s per card) before the price requests. Bulk fetches also\r\n  pass their abort signal through to the network calls now.\r\n- No scan-index rebuild: descriptor, `SCAN_VERSION`, `DATA_VERSION` and card data\r\n  are unchanged.\n\n---\n\nDebug build of the PocketVaultTCG Android app (debug-signed). Sideload for testing.\nBuilt locally from 27ba8dcc5684d7ae77f3c5c5b440d6fd07b0c0b2.",
+  "releaseUrl": "https://github.com/ImLogueybear/PocketVaultTCG/releases/tag/v0.36.3",
+  "publishedAt": "2026-12-08T02:49:10.933Z"
+}
